@@ -1,0 +1,36 @@
+{
+    "name": "loglens-live-viewer",
+    "version": "1.0.2",
+    "description": "Modern Real-time Log Viewer in your terminal",
+    "main": "index.js",
+    "bin": {
+        "loglens": "bin.js"
+    },
+    "files": [
+        "index.js",
+        "bin.js",
+        "public/**/*"
+    ],
+    "scripts": {
+        "start": "node index.js",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "log",
+        "viewer",
+        "cli",
+        "dashboard",
+        "websocket",
+        "real-time",
+        "monitoring"
+    ],
+    "author": "LogLens User",
+    "license": "ISC",
+    "dependencies": {
+        "chokidar": "^3.5.3",
+        "commander": "^11.1.0",
+        "cors": "^2.8.5",
+        "express": "^4.18.2",
+        "socket.io": "^4.7.4"
+    }
+}
