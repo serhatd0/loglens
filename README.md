@@ -4,8 +4,6 @@
 LogLens, terminalde akan (`tail -f`) sıkıcı logları, modern bir web arayüzüne taşıyan hafif bir CLI aracıdır.
 Log dosyanıza gelen her satırı anlık olarak yakalar, renklendirir ve filtreleme yapmanızı sağlar.
 
-![LogLens](https://via.placeholder.com/800x400?text=LogLens+Dashboard+Preview)
-
 ## 🚀 Hızlı Kurulum
 
 Bilgisayarınıza (veya sunucunuza) global bir araç olarak kurun:
